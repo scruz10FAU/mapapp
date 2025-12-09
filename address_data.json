@@ -65,10 +65,10 @@
     },
     "Northlake Blvd & Seminole Pratt Whitney Rd, Florida, 33470": {
         "title": "The Grinch of Northlake",
-        "description": "The grinch directs traffic on Northlake Blvd and Seminole Pratt usually between 8-9PM nightly. Check his website to see if he is out!",
+        "description": "Every night starting the 10th between 8 and 9 on Seminole Pratt and Northlake",
         "image_url": "./static/images/grinch.jpg",
         "website_url": "https://www.facebook.com/Grinchofnorthlake",
-        "confirmed_2025": false,
+        "confirmed_2025": true,
         "confirmed_2024": true
     },
     "11106 150th Ct N, Jupiter, FL 33478": {
@@ -122,6 +122,30 @@
         "title": "17774 Hamlin Blvd",
         "description": "",
         "image_url": "./static/images/17774hamlin.jpg",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "18592 94th Street North, Loxahatchee, Florida, 33470": {
+        "title": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
+        "description": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
+        "image_url": "./static/images/street_94.jpg",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "129th Terrace N & 159th Ct N, Jupiter Farms, FL 33478": {
+        "title": "159th & 129th, Jupiter Farms",
+        "description": "Show is live! Come enjoy it from sundown to 10pm. Please respect the neighbors to the north and stay on my side of the street. </br>Radio Station is 93.1",
+        "image_url": "./static/images/jupiter_farms.jpg",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "14792 Stirrup Ln, Wellington, FL, 33414": {
+        "title": "The Schifano Family Display",
+        "description": "",
+        "image_url": "./static/images/schifano_fam.jpeg",
         "website_url": "",
         "confirmed_2025": true,
         "confirmed_2024": false
