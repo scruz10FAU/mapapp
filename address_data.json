@@ -104,10 +104,10 @@
     },
     "110 Segovia Ave, royal palm beach, FL": {
         "title": "Lights on Segovia Ave",
-        "description": "Runs 6-9 every night until new years ",
+        "description": "We welcome you to come see the lights on Segovia Ave. in LaMancha they run on FM channel 88.7 show runs from 6-9 every day until new years.",
         "image_url": "./static/images/segovia.jpg",
         "website_url": "https://www.facebook.com/share/AM5VQqWBMpLj4ok4/?mibextid=wwXIfr",
-        "confirmed_2025": false,
+        "confirmed_2025": true,
         "confirmed_2024": true
     },
     "13421 79th Ct N, West Palm Bch, FL, 33412": {
@@ -147,6 +147,70 @@
         "description": "",
         "image_url": "./static/images/schifano_fam.jpeg",
         "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "2700 SE 6th St, Pompano Beach, FL, 33062": {
+        "title": "The Macek Family Christmas Lights",
+        "description": "🗓️ November 27th 2025 - January 6th 2026</br>⏰ 6pm - 10pm (weather permitting)</br>🎟️ Free To Visit / Free Parking</br>The Macek Family Holiday Display is 1 of the most, if not THE most popular Holiday Displays in South Florida and for good reason! They have over 170,000 lights and everything looks beautiful. We love the Santa's Workshop and they handmade most of their displays. This place brings a really large crowd the closer it gets to Christmas so if you want a more chill experience, go there soon </br>(credit https://www.facebook.com/CodieNDrew)",
+        "image_url": "./static/images/macek.jpg",
+        "website_url": "https://www.yelp.com/biz/the-macek-family-christmas-lights-pompano-beach",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "306 SE 6th St, Dania Beach, FL 33004": {
+        "title": "The Fuccile Family Christmas Lights Display",
+        "description": "The Fuccile Family Christmas Light Display is back in Dania Beach 🎄✨</br>📍306 SE 6th St, Dania Beach</br>Lights go on at 6pm, weather permitting</br>I absolutely LOVE this light display. I am so thankful for this family that puts on the most beautiful and elegant decorations for the community every year. You'll find a huge tree, tons of dazzling lights everywhere, major inflatables, and even animatronics! It's perfect families to enjoy. For parking, you'll usually see people park on the side of the road or drive by this display. Like any other major display, it can be tricky to park. Keep in mind to be respectful of the neighbors and lights! </br>(credit https://www.facebook.com/thebrowardscene)",
+        "image_url": "./static/images/fuccile1.jpg",
+        "website_url": "https://www.instagram.com/fuccilechristmaslights/",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "400 NW 73rd Avenue, Plantation, Florida, 33317": {
+        "title": "Christmas Castle",
+        "description": "Free Christmas light display you can walk thru in broward ✨☃️</br>📍Plantation City Hall - 400 NW 73rd Ave, Plantation</br>Starting December 6th</br>All nights until January 6th</br>Love the light displays they have here, they have some really unique ones! Perfect for families and kids to walk around to check the lights, the tree, & displays.</br>Follow @thebrowardscene for more Christmas lights & holiday things to do, events, & restaurants in Broward County and Fort Lauderdale 🎄</br>(credit https://www.facebook.com/thebrowardscene)",
+        "image_url": "./static/images/christmascastle.png",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "2100 NW 112th Ter, Pembroke Pines, FL, 33026": {
+        "title": "Grazianis Family Christmas Lights",
+        "description": "✨🎄 The Graziani Family Christmas Display 🎄✨</br>One of South Florida’s most magical holiday traditions is back in Pembroke Pines — and it’s FREE!</br>Get ready for Disney-themed lights, dazzling decorations, animatronics, bubble “snow,” and all the festive vibes your family will love. 💫</br>📍 Location: 2100 NW 112th Terrace, Pembroke Pines, FL</br>🕕 When: Nightly from ~6 PM-10 PM </br>💸 Cost: Free</br>🎥 Expect: Magical Disney scenes, animated characters, bubble machines & LOTS of lights</br>(credit https://www.instagram.com/todowithkidsbroward)",
+        "image_url": "./static/images/graziani.jpg",
+        "website_url": "https://www.yelp.com/biz/grazianis-family-christmas-lights-pembroke-pines",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "15906 129th Pl N, Jupiter, FL, 33478": {
+        "title": "Dependable Electric Light Show",
+        "description": "Posting to let everyone know that the Dependable Electric Light show is now live! The show is not 100%; needing small repairs here and there, but we will fix them as time allows. Hot Chocolate night is on Friday, December 20th at 6:00pm. Please spread the word and share this information. We will make an official Facebook Event with more details soon. </br>This year we are collecting donations to help improve Jupiter Farms Park baseball fields. Having coached for years and having a son that plays baseball, these fields need a proper fence, batting cages, and improvements. I played on these fields as a child and they are EXACTLY the same 30+ years later. Palm Beach County Parks Department has mentioned that JTAA would be able to pay for improvements to get the ball moving faster than if PBC approved it. JTAA has agreed to allocate all donations collected this Christmas season to go directly to Jupiter Farms Park fields. I would really love to make this dream become a reality so that the kids can enjoy baseball to its fullest in our little hometown. Please consider a donation via Venmo here: https://venmo.com/u/DELightsCharity or cash on site.  </br>Thank you all for your patience, kind words, and encouragement to help keep this tradition going. We put in a lot of time and effort into the display to help spread Christmas joy. This show is the only advertising Dependable Electric does and our hope is that it brings Christmas Joy to our community.</br>Thank you and God Bless,</br>Billy",
+        "image_url": "./static/images/dependable.jpg",
+        "website_url": "https://www.facebook.com/DependableElectric/",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "1097 Hillsboro Mile, Hillsboro Beach, 33062": {
+        "title": "Hillsboro Mile",
+        "description": "Theres a beautiful Free to visit light display that you can drive-thru on Hillsboro Mile also known as Millionaire Mile</br>📍1097 Hillsboro Mile, Hillsboro Beach</br>This display is up til December 31st</br>(credit https://www.facebook.com/CodieNDrew)",
+        "image_url": "./static/images/hillsboromile.png",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "1237 Islamorada Dr, Jupiter, FL, 33458": {
+        "title": "Lights of Islamorada Drive",
+        "description": "We look forward to you coming and spending time with us this holiday season to enjoy the majesty of Christmas, December 1 - January 1</br>Two neighbors come together to light up the holidays during Halloween & Christmas🎃🎄🎅🏻</br>We love exterior illumination!</br>📍Jupiter, FL",
+        "image_url": "./static/images/islamorada.jpg",
+        "website_url": "https://www.instagram.com/lights_of_islamorada_drive/",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "4007 NW 5th Ave, Boca Raton, FL, 33431": {
+        "title": "5th Ave Christmas Lights",
+        "description": "5th Ave Christmas Lights</br>📍 4007 NW Fifth Ave, Boca Raton, FL 33431</br>🗓️ Now - December 31st 2024</br>⏰ 6pm - 9pm (weather permitting)</br>We love the Christmas spirit this neighborhood brings to the community! Multiple houses go all out with their decorations. Wear the red pajamas, sip on hot cocoa and take some holiday pictures!</br>Pick up our 2025 Holiday Guide today and explore the beautiful house displays with your family.",
+        "image_url": "./static/images/5thave.jpg",
+        "website_url": "https://www.yelp.com/biz/5th-ave-christmas-lights-boca-raton",
         "confirmed_2025": true,
         "confirmed_2024": false
     }
