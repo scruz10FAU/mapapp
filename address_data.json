@@ -3,7 +3,7 @@
         "title": "Mega Christmas Lights Show",
         "description": "We invite you to our Mega Christmas Lights Show! 🎅🏼🎄☃️ </br> Show Days: </br>Our first show will be on </br> • Saturday December 6 at 7:00pm and 8:30pm </br>Second show will be on </br> • Sunday December 7 at 7:00pm </br> Then the shows will be every weekend until January 4, 2026 </br> • Friday 7:00pm </br> • Saturday 7:00pm and 8:30pm </br> • Sunday 7:00pm </br>We hope you enjoy this show made with lots of love for our friends, neighbors and everyone ❤️</br>Happy Holidays to everyone and thank you!❤️",
         "image_url": "./static/images/megaXmas.jpeg",
-        "website_url": "https://www.facebook.com/viviana.b.gonella/videos/931308408949650",
+        "website_url": "https://www.facebook.com/events/1912895202597952/",
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -175,7 +175,7 @@
         "confirmed_2024": false
     },
     "2100 NW 112th Ter, Pembroke Pines, FL, 33026": {
-        "title": "Grazianis Family Christmas Lights",
+        "title": "Graziani Family Christmas Lights",
         "description": "✨🎄 The Graziani Family Christmas Display 🎄✨</br>One of South Florida’s most magical holiday traditions is back in Pembroke Pines — and it’s FREE!</br>Get ready for Disney-themed lights, dazzling decorations, animatronics, bubble “snow,” and all the festive vibes your family will love. 💫</br>📍 Location: 2100 NW 112th Terrace, Pembroke Pines, FL</br>🕕 When: Nightly from ~6 PM-10 PM </br>💸 Cost: Free</br>🎥 Expect: Magical Disney scenes, animated characters, bubble machines & LOTS of lights</br>(credit https://www.instagram.com/todowithkidsbroward)",
         "image_url": "./static/images/graziani.jpg",
         "website_url": "https://www.yelp.com/biz/grazianis-family-christmas-lights-pembroke-pines",
@@ -211,6 +211,22 @@
         "description": "5th Ave Christmas Lights</br>📍 4007 NW Fifth Ave, Boca Raton, FL 33431</br>🗓️ Now - December 31st 2024</br>⏰ 6pm - 9pm (weather permitting)</br>We love the Christmas spirit this neighborhood brings to the community! Multiple houses go all out with their decorations. Wear the red pajamas, sip on hot cocoa and take some holiday pictures!</br>Pick up our 2025 Holiday Guide today and explore the beautiful house displays with your family.",
         "image_url": "./static/images/5thave.jpg",
         "website_url": "https://www.yelp.com/biz/5th-ave-christmas-lights-boca-raton",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "1131 SW 9th Ave, Fort Lauderdale, FL, 33315": {
+        "title": "Messingschlager Family Holiday Display",
+        "description": "Now - December 31st, 2024</br>⏰ Mon - Sun: 6 PM - 10 PM</br>🎟️ Free</br>This is the best holiday home in Fort Lauderdale! Featured on ABC’s The Great Christmas Light Fight, this display is nothing short of magical. With over 300,000 lights, animated Santa statues, artificial snow, and a stunning walkway under glowing lights, this is a holiday wonderland you don’t want to miss. ✨</br>There’s a spacious area for parking, but it gets busy as Christmas approaches, so plan ahead and arrive early for the best experience. 🚗</br>Don’t miss this amazing holiday experience and follow @thebrowardscene for more amazing holiday homes in South Florida! 🎄</br>(credit: https://www.instagram.com/thebrowardscene/)",
+        "image_url": "./static/images/messingschlager.png",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "17186 90th St N, Loxahatchee, FL, 33470": {
+        "title": "Merry Little Christmas",
+        "description": "",
+        "image_url": "./static/images/merrychristmas.jpeg",
+        "website_url": "",
         "confirmed_2025": true,
         "confirmed_2024": false
     }
