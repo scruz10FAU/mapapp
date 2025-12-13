@@ -229,5 +229,13 @@
         "website_url": "",
         "confirmed_2025": true,
         "confirmed_2024": false
+    },
+    "161 Parkwood Dr, Royal palm beach, FL, 33411": {
+        "title": "Dancing Christmas lights",
+        "description": "Dancing Christmas lights",
+        "image_url": "",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
     }
 }
