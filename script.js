@@ -203,7 +203,8 @@ class ChristmasLightsApp {
         
         for (const address of addresses) {
             const location = this.locations[address];
-            const coords = await this.geocodeAddress(address);
+            //const coords = await this.geocodeAddress(address);
+            let coords = location.coordinates || await this.geocodeAddress(address);
             console.log(`Location ${address} coordinates ${Object.values(coords)}`);
             
             if (coords) {

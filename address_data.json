@@ -9,10 +9,10 @@
     },
     "12401 80th Lane N": {
         "title": "12401 80th Lane N",
-        "description": "",
-        "image_url": "./static/images/lightshow1.jpg",
+        "description": "Great mix of colors, unique animated lawn decorations and music!",
+        "image_url": "./static/images/1240180thlane.jpeg",
         "website_url": "",
-        "confirmed_2025": false,
+        "confirmed_2025": true,
         "confirmed_2024": true
     },
     "12218 54th St N, West Palm Beach, FL 33411": {
@@ -55,7 +55,7 @@
         "confirmed_2025": true,
         "confirmed_2024": true
     },
-    "910 South Patrick Circle, West Palm Beach, 33406": {
+    "910 South Patrick Circle, West Palm Beach, FL, 33406": {
         "title": "Kazen's Christmas Light Display",
         "description": "Come by and check us out!</br>910 South Patrick Circle</br>West Palm Beach</br>33406</br>",
         "image_url": "./static/images/kazenFamily.jpg",
@@ -63,13 +63,17 @@
         "confirmed_2025": true,
         "confirmed_2024": true
     },
-    "Northlake Blvd & Seminole Pratt Whitney Rd, Florida, 33470": {
+    "Northlake Blvd & Seminole Pratt Whitney Rd, Loxahatchee, FL, 33470": {
         "title": "The Grinch of Northlake",
         "description": "Every night starting the 10th between 8 and 9 on Seminole Pratt and Northlake",
         "image_url": "./static/images/grinch.jpg",
         "website_url": "https://www.facebook.com/Grinchofnorthlake",
         "confirmed_2025": true,
-        "confirmed_2024": true
+        "confirmed_2024": true,
+            "coordinates": {
+            "lat": 26.81197,
+            "lng": -80.29356
+        }
     },
     "11106 150th Ct N, Jupiter, FL 33478": {
         "title": "Pig Farm Christmas Light Show",
@@ -232,6 +236,14 @@
     },
     "161 Parkwood Dr, Royal palm beach, FL, 33411": {
         "title": "Hargrove Family Light Show",
+        "description": "Christmas lights synced to music",
+        "image_url": "",
+        "website_url": "",
+        "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "15345 66th Ct N, Loxahatchee, FL, 33470": {
+        "title": "15345 66th Ct N",
         "description": "Christmas lights synced to music",
         "image_url": "",
         "website_url": "",
