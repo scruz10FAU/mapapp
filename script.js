@@ -611,8 +611,12 @@ class ChristmasLightsApp {
 
 
     applyFilters() {
-        const searchTerm = document.getElementById('search-input').value;
-        this.filterLocations(searchTerm);
+        // If a radius search is active, re-run it so the confirmed filter applies within the radius
+        if (this.radiusCircle) {
+            this.searchByRadius();
+        } else {
+            this.filterLocations('');
+        }
     }
 
     renderLocationsList() {
