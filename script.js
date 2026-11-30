@@ -316,7 +316,7 @@ class ChristmasLightsApp {
             <div class="popup-content-map">
                 <div class="popup-title">${location.title} ${confirmedBadge}</div>
                 ${checkboxHtml}
-                <div><strong>${address}</strong></div>
+                ${this.isCancelled(location) ? '' : `<div><strong>${address}</strong></div>`}
                 ${imageHtml}
                 <div class="popup-description">${location.description.replace(/(<\/br>|<br>)/gi, '<br>')}</div>
                 ${websiteHtml}
@@ -689,7 +689,7 @@ class ChristmasLightsApp {
                     <div class="location-title">${location.title}</div>
                     ${confirmedBadge}
                 </div>
-                <div class="location-address">${address}</div>
+                ${cancelled ? '' : `<div class="location-address">${address}</div>`}
                 <div class="location-description">${truncatedDescription}${location.description.length > 150 ? '...' : ''}</div>
             `;
 
@@ -873,7 +873,7 @@ class ChristmasLightsApp {
         modalBody.innerHTML = `
             <h2>${location.title} ${confirmedBadge}</h2>
             ${checkboxHtml}
-            <p><strong>Address:</strong> ${address}</p>
+            ${this.isCancelled(location) ? '' : `<p><strong>Address:</strong> ${address}</p>`}
             ${imageHtml}
             <div style="line-height: 1.6;">
                 ${location.description.replace(/(<\/br>|<br>)/gi, '<br>')}
