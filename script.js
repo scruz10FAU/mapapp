@@ -200,7 +200,16 @@ class ChristmasLightsApp {
             popupAnchor: [1, -34],
             shadowSize: [41, 41]
         });
-        
+
+        const cancelledIcon = L.icon({
+            iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-grey.png',
+            shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/0.7.7/images/marker-shadow.png',
+            iconSize: [25, 41],
+            iconAnchor: [12, 41],
+            popupAnchor: [1, -34],
+            shadowSize: [41, 41]
+        });
+
         for (const address of addresses) {
             const location = this.locations[address];
             //const coords = await this.geocodeAddress(address);
@@ -209,7 +218,9 @@ class ChristmasLightsApp {
             
             if (coords) {
                 valid++;
-                const marker = L.marker([coords.lat, coords.lng], { icon: defaultIcon }).addTo(this.map);
+                const marker = L.marker([coords.lat, coords.lng], {
+                    icon: this.isCancelled(location) ? cancelledIcon : defaultIcon
+                }).addTo(this.map);
                 
                 const popupContent = this.createPopupContent(address, location);
                 /*
@@ -223,7 +234,7 @@ class ChristmasLightsApp {
                     this.showLocationDetails(address, location);
                 });
                 
-                this.markers.push({ marker, address, location, coords, defaultIcon, selectedIcon });
+                this.markers.push({ marker, address, location, coords, defaultIcon, selectedIcon, cancelledIcon });
             }
 
             
@@ -239,13 +250,47 @@ class ChristmasLightsApp {
     }
 
     updateMarkerColors() {
-        this.markers.forEach(({ marker, address, defaultIcon, selectedIcon }) => {
-            if (this.selectedLocations.has(address)) {
+        this.markers.forEach(({ marker, address, location, defaultIcon, selectedIcon, cancelledIcon }) => {
+            if (this.isCancelled(location)) {
+                marker.setIcon(cancelledIcon);
+            } else if (this.selectedLocations.has(address)) {
                 marker.setIcon(selectedIcon);
             } else {
                 marker.setIcon(defaultIcon);
             }
         });
+    }
+
+    // A place marked "cancelled_2026": true in address_data.json is shown but can't be added to a trip
+    isCancelled(location) {
+        return !!(location && location.cancelled_2026);
+    }
+
+    // Badge shown next to a place's title: "Cancelled 2026" wins over "Confirmed 2026"
+    statusBadge(location, extraStyle = '') {
+        const style = extraStyle ? ` style="${extraStyle}"` : '';
+        if (this.isCancelled(location)) {
+            return `<span class="cancelled-badge"${style}>Cancelled 2026</span>`;
+        }
+        if (location.confirmed_2026) {
+            return `<span class="confirmed-badge"${style}>Confirmed 2026</span>`;
+        }
+        return '';
+    }
+
+    // "Add to trip" checkbox for the popup / details window, or a notice if cancelled
+    tripCheckboxHtml(address, location) {
+        if (this.isCancelled(location)) {
+            return `<div class="cancelled-notice">This show is cancelled for 2026 and can't be added to a trip.</div>`;
+        }
+        const isSelected = this.selectedLocations.has(address);
+        return `
+            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; margin-bottom: 10px;">
+                <input style="width: 30px; height: 30px;" type="checkbox" ${isSelected ? 'checked' : ''}
+                    onchange="christmasLightsApp.toggleSelectionFromMarker('${address.replace(/'/g, "\\'")}', this.checked)">
+                <span>Add to trip</span>
+            </label>
+            `;
     }
 
     toggleSelectionFromMarker(address) {
@@ -263,19 +308,9 @@ class ChristmasLightsApp {
             ? `<a href="${location.website_url}" target="_blank" class="popup-website">Visit Website</a>` 
             : '';
         
-        const confirmedBadge = location.confirmed_2026 
-            ? '<span class="confirmed-badge">Confirmed 2026</span>' 
-            : '';
+        const confirmedBadge = this.statusBadge(location);
+        const checkboxHtml = this.tripCheckboxHtml(address, location);
 
-        const isSelected = this.selectedLocations.has(address);
-        const checkboxHtml = `
-        <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; margin-bottom: 10px;">
-            <input style="width: 30px; height: 30px;" type="checkbox" ${isSelected ? 'checked' : ''} 
-                   onchange="christmasLightsApp.toggleSelectionFromMarker('${address.replace(/'/g, "\\'")}', this.checked)">
-            <span>Add to trip</span>
-        </label>
-        `;
-            
         return `
             <div class="popup-content-map">
                 <div class="popup-title">${location.title} ${confirmedBadge}</div>
@@ -638,11 +673,10 @@ class ChristmasLightsApp {
 
         for (const [address, location] of Object.entries(this.filteredLocations)) {
             const item = document.createElement('div');
-            item.className = `location-item ${this.selectedLocations.has(address) ? 'selected' : ''}`;
-            
-            const confirmedBadge = location.confirmed_2026 
-                ? '<span class="confirmed-badge">Confirmed 2026</span>' 
-                : '';
+            const cancelled = this.isCancelled(location);
+            item.className = `location-item ${this.selectedLocations.has(address) ? 'selected' : ''} ${cancelled ? 'cancelled' : ''}`;
+
+            const confirmedBadge = this.statusBadge(location);
 
             const truncatedDescription = location.description
                 .replace(/(<\/br>|<br>)/gi, ' ')
@@ -650,7 +684,7 @@ class ChristmasLightsApp {
 
             item.innerHTML = `
                 <div class="location-header">
-                    <input type="checkbox" style="width: 30px; height: 30px;" class="location-checkbox" ${this.selectedLocations.has(address) ? 'checked' : ''}>
+                    <input type="checkbox" style="width: 30px; height: 30px;" class="location-checkbox" ${this.selectedLocations.has(address) ? 'checked' : ''} ${cancelled ? 'disabled title="Cancelled for 2026"' : ''}>
                     <div class="location-title">${location.title}</div>
                     ${confirmedBadge}
                 </div>
@@ -681,7 +715,9 @@ class ChristmasLightsApp {
     }
 
     toggleSelection(address) {
-        if (this.selectedLocations.has(address)) {
+        if (this.isCancelled(this.locations[address])) {
+            this.selectedLocations.delete(address);
+        } else if (this.selectedLocations.has(address)) {
             this.selectedLocations.delete(address);
         } else {
             this.selectedLocations.add(address);
@@ -692,8 +728,10 @@ class ChristmasLightsApp {
     }
 
     selectAll() {
-        for (const address of Object.keys(this.filteredLocations)) {
-            this.selectedLocations.add(address);
+        for (const [address, location] of Object.entries(this.filteredLocations)) {
+            if (!this.isCancelled(location)) {
+                this.selectedLocations.add(address);
+            }
         }
         this.renderLocationsList();
         this.updateTripButton();
@@ -828,18 +866,8 @@ class ChristmasLightsApp {
             ? `<p><a href="${location.website_url}" target="_blank" style="color: #2c5aa0; text-decoration: none;">Visit Website →</a></p>` 
             : '';
         
-        const confirmedBadge = location.confirmed_2026 
-            ? '<span class="confirmed-badge" style="display: inline-block; margin-left: 10px;">Confirmed 2026</span>' 
-            : '';
-
-        const isSelected = this.selectedLocations.has(address);
-        const checkboxHtml = `
-            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; margin-bottom: 10px;">
-                <input style="width: 30px; height: 30px;" type="checkbox" ${isSelected ? 'checked' : ''} 
-                    onchange="christmasLightsApp.toggleSelectionFromMarker('${address.replace(/'/g, "\\'")}', this.checked)">
-                <span>Add to trip</span>
-            </label>
-            `;
+        const confirmedBadge = this.statusBadge(location, 'display: inline-block; margin-left: 10px;');
+        const checkboxHtml = this.tripCheckboxHtml(address, location);
 
         modalBody.innerHTML = `
             <h2>${location.title} ${confirmedBadge}</h2>
