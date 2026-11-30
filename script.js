@@ -263,8 +263,8 @@ class ChristmasLightsApp {
             ? `<a href="${location.website_url}" target="_blank" class="popup-website">Visit Website</a>` 
             : '';
         
-        const confirmedBadge = location.confirmed_2025 
-            ? '<span class="confirmed-badge">Confirmed 2025</span>' 
+        const confirmedBadge = location.confirmed_2026 
+            ? '<span class="confirmed-badge">Confirmed 2026</span>' 
             : '';
 
         const isSelected = this.selectedLocations.has(address);
@@ -454,7 +454,7 @@ class ChristmasLightsApp {
                 const distanceMiles = distance * 0.621371;
                 
                 const withinRadius = distanceMiles <= radius;
-                const matchesConfirmed = !confirmedOnly || location.confirmed_2025;
+                const matchesConfirmed = !confirmedOnly || location.confirmed_2026;
                 
                 if (withinRadius && matchesConfirmed) {
                     this.filteredLocations[address] = location;
@@ -587,7 +587,7 @@ class ChristmasLightsApp {
                 location.title.toLowerCase().includes(term) ||
                 location.description.toLowerCase().includes(term);
             
-            const matchesConfirmed = !confirmedOnly || location.confirmed_2025;
+            const matchesConfirmed = !confirmedOnly || location.confirmed_2026;
             
             if (matchesSearch && matchesConfirmed) {
                 this.filteredLocations[address] = location;
@@ -636,8 +636,8 @@ class ChristmasLightsApp {
             const item = document.createElement('div');
             item.className = `location-item ${this.selectedLocations.has(address) ? 'selected' : ''}`;
             
-            const confirmedBadge = location.confirmed_2025 
-                ? '<span class="confirmed-badge">Confirmed 2025</span>' 
+            const confirmedBadge = location.confirmed_2026 
+                ? '<span class="confirmed-badge">Confirmed 2026</span>' 
                 : '';
 
             const truncatedDescription = location.description
@@ -755,7 +755,7 @@ class ChristmasLightsApp {
         for (const [address, location] of Object.entries(data)) {
             textList += `${location.title}\n`;
             textList += `Address: ${address}\n`;
-            textList += `Confirmed 2025: ${location.confirmed_2025 ? 'Yes' : 'No'}\n`;
+            textList += `Confirmed 2026: ${location.confirmed_2026 ? 'Yes' : 'No'}\n`;
             if (location.website_url) {
                 textList += `Website: ${location.website_url}\n`;
             }
@@ -824,8 +824,8 @@ class ChristmasLightsApp {
             ? `<p><a href="${location.website_url}" target="_blank" style="color: #2c5aa0; text-decoration: none;">Visit Website →</a></p>` 
             : '';
         
-        const confirmedBadge = location.confirmed_2025 
-            ? '<span class="confirmed-badge" style="display: inline-block; margin-left: 10px;">Confirmed 2025</span>' 
+        const confirmedBadge = location.confirmed_2026 
+            ? '<span class="confirmed-badge" style="display: inline-block; margin-left: 10px;">Confirmed 2026</span>' 
             : '';
 
         const isSelected = this.selectedLocations.has(address);
@@ -1486,7 +1486,7 @@ class ChristmasLightsApp {
                 description: stop.location.description,
                 image_url: stop.location.image_url,
                 website_url: stop.location.website_url,
-                confirmed_2025: stop.location.confirmed_2025
+                confirmed_2026: stop.location.confirmed_2026
             })),
             settings: {
                 optimized: document.getElementById('optimize-route').checked,
@@ -1523,8 +1523,8 @@ class ChristmasLightsApp {
             text += `STOP ${stop.order}: ${stop.title}\n`;
             text += `-`.repeat(50) + '\n';
             text += `Address: ${stop.address}\n`;
-            if (stop.confirmed_2025) {
-                text += `✓ Confirmed for 2025\n`;
+            if (stop.confirmed_2026) {
+                text += `✓ Confirmed for 2026\n`;
             }
             text += `\nDescription:\n${stop.description.replace(/(<\/br>|<br>)/gi, '\n')}\n`;
             if (stop.website_url) {
@@ -2026,7 +2026,7 @@ class ChristmasLightsApp {
             description: document.getElementById('description').value,
             image_url: document.getElementById('image-url').value || 'placeholder.png',
             website_url: document.getElementById('website-url').value || null,
-            confirmed_2025: document.getElementById('confirmed-2025').checked
+            confirmed_2026: document.getElementById('confirmed-2026').checked
         };
 
         this.locations[newLocation.address] = {
@@ -2034,7 +2034,7 @@ class ChristmasLightsApp {
             description: newLocation.description,
             image_url: newLocation.image_url,
             website_url: newLocation.website_url,
-            confirmed_2025: newLocation.confirmed_2025
+            confirmed_2026: newLocation.confirmed_2026
         };
 
         this.filteredLocations = {...this.locations};

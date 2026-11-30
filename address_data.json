@@ -4,6 +4,7 @@
         "description": "We invite you to our Mega Christmas Lights Show! 🎅🏼🎄☃️ </br> Show Days: </br>Our first show will be on </br> • Saturday December 6 at 7:00pm and 8:30pm </br>Second show will be on </br> • Sunday December 7 at 7:00pm </br> Then the shows will be every weekend until January 4, 2026 </br> • Friday 7:00pm </br> • Saturday 7:00pm and 8:30pm </br> • Sunday 7:00pm </br>We hope you enjoy this show made with lots of love for our friends, neighbors and everyone ❤️</br>Happy Holidays to everyone and thank you!❤️",
         "image_url": "./static/images/megaXmas.jpeg",
         "website_url": "https://www.facebook.com/events/1912895202597952/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -12,6 +13,7 @@
         "description": "Great mix of colors, unique animated lawn decorations and music!",
         "image_url": "./static/images/1240180thlane.jpeg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -20,6 +22,7 @@
         "description": "Happy Holidays!</br>We are ready at A Miracle on 54th Street.</br>Hours are Sunday to Thursday 6:30 to 9:00 pm</br>Friday and Saturday 6:30 to 10:00 pm.</br>Tune your radio to 88.7 FM</br>Please feel welcome to walk in to see the Christmas village in our barn.</br>We ask to please not touch any of the displays or walk through them as there are many extension cords around them. Just follow the path please.",
         "image_url": "./static/images/Hammerle.png",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -28,6 +31,7 @@
         "description": "",
         "image_url": "",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": false,
         "confirmed_2024": true
     },
@@ -36,6 +40,7 @@
         "description": "THE GRINCH IS BACK IN TOWN </br>Come visit the GRINCH in Whooville and take your </br>holiday pics. Tunnel of lights, scavenger hunt and interact with the Grinch.</br>405 Las Palmas Street in La Mancha </br>Tonight Friday 7:30 - 9</br>Saturday 12/7  6:30 -930</br>Sunday 12/8 6:30 -9</br>",
         "image_url": "https://targadev.com/lightshow2025/static/images/whoville.jpg",
         "website_url": "https://www.facebook.com/profile.php?id=61583863263559",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -44,6 +49,7 @@
         "description": "The Martino Family Christmas Lights in Wellington Florida. Our family has been putting up our display for over 40 years here in South Florida starting down in Miramar in the early 70's. We have thousands of computerized lights as well as original displays that we have had in our family for generations.<br>If you are here in South Florida we invite you, your family and friends to stop by, say hello and enjoy our display as well as our neighbors displays.<br>Make sure to tag Martino Family Christmas Lights! \ud83c\udf84<br>We are located in Paddock Park 1 at 14876 Stirrup Lane, Wellington FL 33414. Our display will be up through January 1st from 6PM - 11PM nightly.<br>Have a Safe, Healthy and Happy Holiday Season.<br>Merry Christmas,<br>The Martino Family",
         "image_url": "./static/images/martino.jpg",
         "website_url": "https://www.facebook.com/MartinoFamilyChristmasLights/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -52,6 +58,7 @@
         "description": "Gabriel Lane is a festive destination in West Palm Beach, FL, known for its enchanting Christmas decorations and holiday spirit. This charming street offers visitors a magical experience with its dazzling light displays and seasonal festivities, creating a joyful atmosphere for all who visit.",
         "image_url": "./static/images/gabrielLane.jpg",
         "website_url": "https://foursquare.com/v/gabriel-lane--the-christmas-street/4c439ccedd1f2d7f28cc7ef9",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -60,6 +67,7 @@
         "description": "Come by and check us out!</br>910 South Patrick Circle</br>West Palm Beach</br>33406</br>",
         "image_url": "./static/images/kazenFamily.jpg",
         "website_url": "https://www.facebook.com/christmaslightdisplay/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -68,6 +76,7 @@
         "description": "Every night starting the 10th between 8 and 9 on Seminole Pratt and Northlake",
         "image_url": "./static/images/grinch.jpg",
         "website_url": "https://www.facebook.com/Grinchofnorthlake",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true,
             "coordinates": {
@@ -80,6 +89,7 @@
         "description": "The show is on a loop. Tune to 97.1 FM or listen on outdoor speakers. I start up the show at 5:30pm it runs through all the song sequences in the loop and starts over again throughout the whole time. It runs this loop until 9:30pm, 10pm if someone is still watching the show.",
         "image_url": "./static/images/pigFarm.jpg",
         "website_url": "https://www.facebook.com/pigfarmlightshow/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -88,6 +98,7 @@
         "description": "\ud83c\udf84\ud83c\udf85\ud83c\udffb It\u2019s finally time! We are<br> LIVE from 11/27 until 12/31. Here is a very helpful FAQ:<br>\ud83d\udc9a DAILY shows at promptly 6:30, 7:30, <br>8:30pm. They last for approx. 20min each.<br>\u2764\ufe0f We are located at 15944 84th Ave <br>North in Palm Beach Gardens.<br>\ud83d\udc9a Each show is different! We rotate <br>50 different songs among the different times <br>(some Christmas, some not). <br>It \u201csnows\u201d following EVERY show along <br>the 159th (dirt road side).<br>\u2764\ufe0f Bring your child\u2019s letter to Santa to <br>put in the mailbox! We have a mailbox <br>out on the dirt road side (159th) <br>by the gate. Feel free to put your letters <br>in there and we will make sure Santa gets them!<br>\ud83d\udc9a This is not a walk-thru type of display. <br>We recommend parking on the side of the road, viewing from the fence <br>or tuning your car radio to 100.9FM. We recommend <br>arriving a little early to secure a spot.<br>\u2764\ufe0f The best spot to view the show is on the dirt <br>road side (159th). It\u2019s the best angle. Park and get out! <br>PLEASE WATCH THE DRAINAGE AREAS THAT ARE FENCED OFF!<br>\ud83d\udc9a If it is pouring down rain, we may not have shows <br>in order to protect our equipment. We will post if this happens.<br>\u2764\ufe0f Santa, food trucks & the Grinch visit a few times <br>before Christmas. We will post 24 hours before any events are planned!<br>\ud83d\udc9a We have some really awesome neighbors. They are <br>amazing and supportive, so please be courteous to our property <br>and our neighbors so we can keep this going each year! <br>Please don\u2019t leave any garbage on the ground, and do not <br>block anyone's driveway.<br>Merry Christmas!! \ud83c\udf85\ud83c\udffb. Key dates: ❤️ Saturday, November 29 - hot chocolate stand, Nanas Pumpkin Bread and our first night of the Little Smiles, Inc. toy drive! (Please bring a new unwrapped toy to put in the donation box) <br>Friday, December 5 - Santa’s arrival night! Meat in the Middle Food Truck   and The Scoop Coop will be on site alongside SANTA. Toy drive will be open. <br> Saturday, December 13 - hot chocolate stand and last night of the toy drive in the igloo.<br>Friday, December 19 - Meat In The Middle & The Scoop Coop on site with SANTA 🎅🏻 <br>~ Kristen & Sean ~<br>Sponsored by Curly Tail Screen & Window, LLC",
         "image_url": "./static/images/country_roads.jpg",
         "website_url": "https://www.facebook.com/countryroadslights",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -95,6 +106,7 @@
         "title": "Heights of Jupiter",
         "description": "The Heights is a pizza slice shaped neighborhood of 1,500 single family ranch and two story homes in Jupiter, Florida. The official name is North Palm Beach Heights but most people just call it the Heights. The Heights is located off of Donald Ross Road and is between I-95 and Abacoa. The Heights neighborhood really loves Christmas and Florida Power and Light really loves the Heights. Every December the Heights shows their love of the holidays by decking out their homes with lights, inflatables, and all kinds of decorations. Some of the highlights are the lighted arches that stretch over the street and street nicknamed Candy Cane Lane because every house on the street is lined with colorful candy canes. My favorite decorations included the robotic arm sleigh flying the rooftop, tropical Santa taking a break from the Christmas madness by lounging out on his beach chair, the lighted flamingos which is so Florida, and all of the Star Wars inflatables because you can't confine Christmas to just this galaxy. Be sure not to miss Hollywood and Pompano Streets.",        "image_url": "./static/images/whovillerJup.jpg",
         "website_url": "https://www.yelp.com/biz/heights-of-jupiter-jupiter",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -103,6 +115,7 @@
         "description": "Who-ville Experience is a unique entertainment destination in Jupiter, FL that offers immersive and interactive experiences for visitors of all ages. With a focus on creativity and imagination, Who-ville Experience provides a whimsical environment where guests can explore, play, and make memories together.",
         "image_url": "./static/images/whovillerJup.jpg",
         "website_url": "https://www.yelp.com/biz/who-ville-experience-jupiter",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -111,6 +124,7 @@
         "description": "We welcome you to come see the lights on Segovia Ave. in LaMancha they run on FM channel 88.7 show runs from 6-9 every day until new years.",
         "image_url": "./static/images/segovia.jpg",
         "website_url": "https://www.facebook.com/share/AM5VQqWBMpLj4ok4/?mibextid=wwXIfr",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -119,6 +133,7 @@
         "description": "Santas mailbox to drop off letters also",
         "image_url": "",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -127,6 +142,7 @@
         "description": "",
         "image_url": "./static/images/17774hamlin.jpg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -135,6 +151,7 @@
         "description": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
         "image_url": "./static/images/street_94.jpg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -143,6 +160,7 @@
         "description": "Show is live! Come enjoy it from sundown to 10pm. Please respect the neighbors to the north and stay on my side of the street. </br>Radio Station is 93.1",
         "image_url": "./static/images/jupiter_farms.jpg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -151,6 +169,7 @@
         "description": "",
         "image_url": "./static/images/schifano_fam.jpeg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -159,6 +178,7 @@
         "description": "🗓️ November 27th 2025 - January 6th 2026</br>⏰ 6pm - 10pm (weather permitting)</br>🎟️ Free To Visit / Free Parking</br>The Macek Family Holiday Display is 1 of the most, if not THE most popular Holiday Displays in South Florida and for good reason! They have over 170,000 lights and everything looks beautiful. We love the Santa's Workshop and they handmade most of their displays. This place brings a really large crowd the closer it gets to Christmas so if you want a more chill experience, go there soon </br>(credit https://www.facebook.com/CodieNDrew)",
         "image_url": "./static/images/macek.jpg",
         "website_url": "https://www.yelp.com/biz/the-macek-family-christmas-lights-pompano-beach",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -167,6 +187,7 @@
         "description": "The Fuccile Family Christmas Light Display is back in Dania Beach 🎄✨</br>📍306 SE 6th St, Dania Beach</br>Lights go on at 6pm, weather permitting</br>I absolutely LOVE this light display. I am so thankful for this family that puts on the most beautiful and elegant decorations for the community every year. You'll find a huge tree, tons of dazzling lights everywhere, major inflatables, and even animatronics! It's perfect families to enjoy. For parking, you'll usually see people park on the side of the road or drive by this display. Like any other major display, it can be tricky to park. Keep in mind to be respectful of the neighbors and lights! </br>(credit https://www.facebook.com/thebrowardscene)",
         "image_url": "./static/images/fuccile1.jpg",
         "website_url": "https://www.instagram.com/fuccilechristmaslights/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -175,6 +196,7 @@
         "description": "Free Christmas light display you can walk thru in broward ✨☃️</br>📍Plantation City Hall - 400 NW 73rd Ave, Plantation</br>Starting December 6th</br>All nights until January 6th</br>Love the light displays they have here, they have some really unique ones! Perfect for families and kids to walk around to check the lights, the tree, & displays.</br>Follow @thebrowardscene for more Christmas lights & holiday things to do, events, & restaurants in Broward County and Fort Lauderdale 🎄</br>(credit https://www.facebook.com/thebrowardscene)",
         "image_url": "./static/images/christmascastle.png",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -183,6 +205,7 @@
         "description": "✨🎄 The Graziani Family Christmas Display 🎄✨</br>One of South Florida’s most magical holiday traditions is back in Pembroke Pines — and it’s FREE!</br>Get ready for Disney-themed lights, dazzling decorations, animatronics, bubble “snow,” and all the festive vibes your family will love. 💫</br>📍 Location: 2100 NW 112th Terrace, Pembroke Pines, FL</br>🕕 When: Nightly from ~6 PM-10 PM </br>💸 Cost: Free</br>🎥 Expect: Magical Disney scenes, animated characters, bubble machines & LOTS of lights</br>(credit https://www.instagram.com/todowithkidsbroward)",
         "image_url": "./static/images/graziani.jpg",
         "website_url": "https://www.yelp.com/biz/grazianis-family-christmas-lights-pembroke-pines",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -191,6 +214,7 @@
         "description": "Posting to let everyone know that the Dependable Electric Light show is now live! The show is not 100%; needing small repairs here and there, but we will fix them as time allows. Hot Chocolate night is on Friday, December 20th at 6:00pm. Please spread the word and share this information. We will make an official Facebook Event with more details soon. </br>This year we are collecting donations to help improve Jupiter Farms Park baseball fields. Having coached for years and having a son that plays baseball, these fields need a proper fence, batting cages, and improvements. I played on these fields as a child and they are EXACTLY the same 30+ years later. Palm Beach County Parks Department has mentioned that JTAA would be able to pay for improvements to get the ball moving faster than if PBC approved it. JTAA has agreed to allocate all donations collected this Christmas season to go directly to Jupiter Farms Park fields. I would really love to make this dream become a reality so that the kids can enjoy baseball to its fullest in our little hometown. Please consider a donation via Venmo here: https://venmo.com/u/DELightsCharity or cash on site.  </br>Thank you all for your patience, kind words, and encouragement to help keep this tradition going. We put in a lot of time and effort into the display to help spread Christmas joy. This show is the only advertising Dependable Electric does and our hope is that it brings Christmas Joy to our community.</br>Thank you and God Bless,</br>Billy",
         "image_url": "./static/images/dependable.jpg",
         "website_url": "https://www.facebook.com/DependableElectric/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -199,6 +223,7 @@
         "description": "Theres a beautiful Free to visit light display that you can drive-thru on Hillsboro Mile also known as Millionaire Mile</br>📍1097 Hillsboro Mile, Hillsboro Beach</br>This display is up til December 31st</br>(credit https://www.facebook.com/CodieNDrew)",
         "image_url": "./static/images/hillsboromile.png",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -207,6 +232,7 @@
         "description": "We look forward to you coming and spending time with us this holiday season to enjoy the majesty of Christmas, December 1 - January 1</br>Two neighbors come together to light up the holidays during Halloween & Christmas🎃🎄🎅🏻</br>We love exterior illumination!</br>📍Jupiter, FL",
         "image_url": "./static/images/islamorada.jpg",
         "website_url": "https://www.instagram.com/lights_of_islamorada_drive/",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -215,6 +241,7 @@
         "description": "5th Ave Christmas Lights</br>📍 4007 NW Fifth Ave, Boca Raton, FL 33431</br>🗓️ Now - December 31st 2024</br>⏰ 6pm - 9pm (weather permitting)</br>We love the Christmas spirit this neighborhood brings to the community! Multiple houses go all out with their decorations. Wear the red pajamas, sip on hot cocoa and take some holiday pictures!</br>Pick up our 2025 Holiday Guide today and explore the beautiful house displays with your family.",
         "image_url": "./static/images/5thave.jpg",
         "website_url": "https://www.yelp.com/biz/5th-ave-christmas-lights-boca-raton",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -223,6 +250,7 @@
         "description": "Now - December 31st, 2024</br>⏰ Mon - Sun: 6 PM - 10 PM</br>🎟️ Free</br>This is the best holiday home in Fort Lauderdale! Featured on ABC’s The Great Christmas Light Fight, this display is nothing short of magical. With over 300,000 lights, animated Santa statues, artificial snow, and a stunning walkway under glowing lights, this is a holiday wonderland you don’t want to miss. ✨</br>There’s a spacious area for parking, but it gets busy as Christmas approaches, so plan ahead and arrive early for the best experience. 🚗</br>Don’t miss this amazing holiday experience and follow @thebrowardscene for more amazing holiday homes in South Florida! 🎄</br>(credit: https://www.instagram.com/thebrowardscene/)",
         "image_url": "./static/images/messingschlager.png",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -231,6 +259,7 @@
         "description": "",
         "image_url": "./static/images/merrychristmas.jpeg",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -239,6 +268,7 @@
         "description": "Christmas lights synced to music",
         "image_url": "",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -247,6 +277,7 @@
         "description": "Christmas lights synced to music",
         "image_url": "",
         "website_url": "",
+        "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": false
     }
