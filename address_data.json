@@ -22,6 +22,7 @@
         "description": "Happy Holidays!</br>We are ready at A Miracle on 54th Street.</br>Hours are Sunday to Thursday 6:30 to 9:00 pm</br>Friday and Saturday 6:30 to 10:00 pm.</br>Tune your radio to 88.7 FM</br>Please feel welcome to walk in to see the Christmas village in our barn.</br>We ask to please not touch any of the displays or walk through them as there are many extension cords around them. Just follow the path please.",
         "image_url": "./static/images/Hammerle.png",
         "website_url": "",
+        "cancelled_2026": true,
         "confirmed_2026": false,
         "confirmed_2025": true,
         "confirmed_2024": true

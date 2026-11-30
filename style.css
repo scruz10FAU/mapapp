@@ -1319,14 +1319,58 @@ body {
 .confirmed-filter-label {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
     margin-top: 10px;
+    min-height: 44px;          /* comfortable tap target */
+    padding: 4px 0;
     cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .search-section .confirmed-filter-label input[type="checkbox"] {
-    width: auto;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
     padding: 0;
     margin: 0;
     border: none;
+    cursor: pointer;
+    accent-color: #155309;     /* match the site's green buttons */
+}
+
+@media (max-width: 768px) {
+    .confirmed-filter-label {
+        min-height: 48px;
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+
+    .search-section .confirmed-filter-label input[type="checkbox"] {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* Trip planner: "Optimize route order" / "Return to starting point" */
+    .trip-options label {
+        gap: 12px;
+        min-height: 48px;
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 16px;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .trip-options input[type="checkbox"] {
+        width: 28px;
+        height: 28px;
+        flex-shrink: 0;
+        margin: 0;
+        cursor: pointer;
+        accent-color: #155309;
+    }
 }
