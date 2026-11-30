@@ -19,7 +19,7 @@
     },
     "12218 54th St N, West Palm Beach, FL 33411": {
         "title": "A Miracle on 54th St",
-        "description": "Happy Holidays!</br>We are ready at A Miracle on 54th Street.</br>Hours are Sunday to Thursday 6:30 to 9:00 pm</br>Friday and Saturday 6:30 to 10:00 pm.</br>Tune your radio to 88.7 FM</br>Please feel welcome to walk in to see the Christmas village in our barn.</br>We ask to please not touch any of the displays or walk through them as there are many extension cords around them. Just follow the path please.",
+        "description": "Cancelled for 2026",
         "image_url": "./static/images/Hammerle.png",
         "website_url": "",
         "cancelled_2026": true,
@@ -282,6 +282,24 @@
         "website_url": "",
         "confirmed_2026": false,
         "confirmed_2025": true,
+        "confirmed_2024": false
+    },
+    "12150 Forest Hill Boulevard, Wellington, FL 33414": {
+        "title": "Holiday Light Displays on the Town Center Promenade",
+        "description": "Throughout the month of December enjoy festive holiday displays and twinkling lights along the scenic Lake Wellington waterfront, courtesy of the Village of Wellington and its community partners. </br> Where to View </br>Town Center Promenade, located behind the Wellington Community Center (12150 Forest Hill Boulevard).",
+        "image_url": "./static/images/well_promenade.jpg",
+        "website_url": "https://www.wellingtonfl.gov/2201/Holiday-Light-Displays",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
+    },
+    "100 N. Clematis Street, West Palm Beach, FL 33401": {
+        "title": "Sandi – Holiday in Paradise Music & Light Shows",
+        "description": "FREE! Thursday, December 3 - Wednesday, December 30: 6 - 10 p.m.</br>with special New Year's Eve hours Thursday, December 31: 8:00 p.m. - Midnight</br>The Great Lawn</br>100 N. Clematis Street</br></br>Starting on the night of the Holiday Tree Lighting, Sandi and the surrounding area will feature dynamic and synchronized nightly music and light shows through Wednesday, Dec. 31, from 6 – 10 p.m. (shows will be extended on New Year’s Eve through midnight). Rides on Ferris will be available during the same time for $5 per person per ride; rules and restrictions apply.</br></br>NOTE:  Shows start on the quarter hour except during special event nights: December 3, 10, 17 & 31. Sandi’s Music & Light Shows will follow a modified schedule on these evenings. Shows may take place between performances or after live entertainment concludes, with extended periods without shows. Please do not rely on the regular show schedule for these dates. Special event showtimes are being finalized and are subject to change.",
+        "image_url": "./static/images/sandi.jpg",
+        "website_url": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Music-Light-Shows",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
         "confirmed_2024": false
     }
 }
