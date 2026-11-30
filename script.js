@@ -30,8 +30,9 @@ class ChristmasLightsApp {
             this.renderLocationsList();
             this.updateTripButton();   
         }, 100);
-        this.addMarkersToMap();
-        
+        // Once every pin is on the map, hide the ones the current filters exclude
+        this.addMarkersToMap().then(() => this.showFilteredOnMap());
+
     }
 
     async loadLocations() {
