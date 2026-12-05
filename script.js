@@ -181,6 +181,7 @@ class ChristmasLightsApp {
 
         let timer = null;
         let activeIndex = -1;
+        let pressingList = false; // true while a finger/mouse is pressed on a suggestion
 
         const close = () => {
             list.innerHTML = '';
@@ -226,9 +227,17 @@ class ChristmasLightsApp {
                     features.forEach(feature => {
                         const li = document.createElement('li');
                         li.textContent = feature.place_name;
-                        // pointerdown fires before the input loses focus, so the tap always registers
+                        // Pick the address on "click" (the LAST event of a tap). Picking it earlier, on
+                        // pointerdown, closed the list mid-tap, and the leftover click then landed on
+                        // whatever was underneath (a checkbox, button or show card).
                         li.addEventListener('pointerdown', (e) => {
+                            pressingList = true;
+                            e.preventDefault(); // keep focus in the input on computers
+                        });
+                        li.addEventListener('click', (e) => {
                             e.preventDefault();
+                            e.stopPropagation();
+                            pressingList = false;
                             choose(feature.place_name);
                         });
                         list.appendChild(li);
@@ -258,7 +267,21 @@ class ChristmasLightsApp {
             }
         });
 
-        input.addEventListener('blur', () => setTimeout(close, 150));
+        // Close when the user taps elsewhere, but not while they're tapping a suggestion
+        // (on phones the input can lose focus before the suggestion's click arrives)
+        input.addEventListener('blur', () => {
+            setTimeout(() => {
+                if (!pressingList) close();
+            }, 150);
+        });
+
+        // If a press on the list didn't end in a click (e.g. the finger slid off to scroll), reset
+        document.addEventListener('pointerup', () => {
+            setTimeout(() => {
+                if (pressingList && document.activeElement !== input) close();
+                pressingList = false;
+            }, 400);
+        });
     }
 
     async geocodeAddress(address) {
