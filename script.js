@@ -161,23 +161,49 @@ class ChristmasLightsApp {
         }).addTo(this.map);
     }
 
-    // Suggest addresses as the user types, using the browser's built-in dropdown (<datalist>)
+    // Show address suggestions from Mapbox in a dropdown under the input as the user types
     setupAddressAutocomplete(inputId) {
         const input = document.getElementById(inputId);
         if (!input) return;
 
-        const list = document.createElement('datalist');
-        list.id = `${inputId}-suggestions`;
-        document.body.appendChild(list);
-        input.setAttribute('list', list.id);
         input.setAttribute('autocomplete', 'off');
 
+        // Wrap the input so the dropdown can sit directly beneath it
+        const wrapper = document.createElement('div');
+        wrapper.className = 'autocomplete-wrapper';
+        input.parentNode.insertBefore(wrapper, input);
+        wrapper.appendChild(input);
+
+        const list = document.createElement('ul');
+        list.className = 'autocomplete-list';
+        wrapper.appendChild(list);
+
         let timer = null;
+        let activeIndex = -1;
+
+        const close = () => {
+            list.innerHTML = '';
+            list.style.display = 'none';
+            activeIndex = -1;
+        };
+
+        const choose = (text) => {
+            input.value = text;
+            close();
+            input.dispatchEvent(new Event('change', { bubbles: true }));
+        };
+
+        const highlight = (index) => {
+            const items = list.querySelectorAll('li');
+            items.forEach((li, i) => li.classList.toggle('active', i === index));
+            activeIndex = index;
+        };
+
         input.addEventListener('input', () => {
             clearTimeout(timer);
             const query = input.value.trim();
             if (query.length < 3 || query === 'Current Location') {
-                list.innerHTML = '';
+                close();
                 return;
             }
             // Wait until the user pauses typing, so we don't look up every keystroke
@@ -190,17 +216,47 @@ class ChristmasLightsApp {
                     );
                     const data = await response.json();
                     if (input.value.trim() !== query) return; // user kept typing
-                    list.innerHTML = '';
-                    (data.features || []).forEach(feature => {
-                        const option = document.createElement('option');
-                        option.value = feature.place_name;
-                        list.appendChild(option);
+
+                    close();
+                    const features = data.features || [];
+                    if (features.length === 0) return;
+
+                    features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature.place_name;
+                        // pointerdown fires before the input loses focus, so the tap always registers
+                        li.addEventListener('pointerdown', (e) => {
+                            e.preventDefault();
+                            choose(feature.place_name);
+                        });
+                        list.appendChild(li);
                     });
+                    list.style.display = 'block';
                 } catch (error) {
                     console.error('Autocomplete error:', error);
                 }
             }, 300);
         });
+
+        // Keyboard support on computers: arrows to move, Enter to pick, Esc to close
+        input.addEventListener('keydown', (e) => {
+            const items = list.querySelectorAll('li');
+            if (!items.length) return;
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                highlight((activeIndex + 1) % items.length);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                highlight((activeIndex - 1 + items.length) % items.length);
+            } else if (e.key === 'Enter' && activeIndex >= 0) {
+                e.preventDefault();
+                choose(items[activeIndex].textContent);
+            } else if (e.key === 'Escape') {
+                close();
+            }
+        });
+
+        input.addEventListener('blur', () => setTimeout(close, 150));
     }
 
     async geocodeAddress(address) {

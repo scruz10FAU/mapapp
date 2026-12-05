@@ -1374,3 +1374,51 @@ body {
         accent-color: #155309;
     }
 }
+
+/* Address autocomplete dropdown (trip planner) */
+.autocomplete-wrapper {
+    position: relative;
+}
+
+.autocomplete-list {
+    display: none;
+    position: absolute;
+    top: calc(100% - 10px);   /* the input has a 10px bottom margin */
+    left: 0;
+    right: 0;
+    z-index: 3000;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.autocomplete-list li {
+    padding: 12px;
+    font-size: 15px;
+    line-height: 1.3;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.autocomplete-list li:last-child {
+    border-bottom: none;
+}
+
+.autocomplete-list li:hover,
+.autocomplete-list li.active {
+    background: #e8f5e9;
+}
+
+@media (max-width: 768px) {
+    .autocomplete-list li {
+        padding: 14px 12px;   /* bigger tap targets on phones */
+        font-size: 16px;
+    }
+}
