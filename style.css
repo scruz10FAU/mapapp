@@ -1159,6 +1159,11 @@ body {
     overflow: hidden;
 }
 
+/* When the section is open, let the address dropdown extend past it instead of being cut off */
+.search-content:not(.collapsed) {
+    overflow: visible;
+}
+
 /* Desktop - always show search content */
 @media (min-width: 769px) {
     .search-content {

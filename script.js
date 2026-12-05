@@ -162,7 +162,8 @@ class ChristmasLightsApp {
     }
 
     // Show address suggestions from Mapbox in a dropdown under the input as the user types
-    setupAddressAutocomplete(inputId) {
+    // onSelect (optional) runs after the user picks a suggestion
+    setupAddressAutocomplete(inputId, onSelect = null) {
         const input = document.getElementById(inputId);
         if (!input) return;
 
@@ -191,6 +192,7 @@ class ChristmasLightsApp {
             input.value = text;
             close();
             input.dispatchEvent(new Event('change', { bubbles: true }));
+            if (onSelect) onSelect(text);
         };
 
         const highlight = (index) => {
@@ -427,6 +429,8 @@ class ChristmasLightsApp {
 
     setupEventListeners() {
         this.setupAddressAutocomplete('trip-start-location');
+        // Picking an address in the Search & Filter box runs the area search right away
+        this.setupAddressAutocomplete('search-input', () => this.searchByRadius());
         /*
         document.getElementById('search-input').addEventListener('input', (e) => {
             this.filterLocations(e.target.value);
