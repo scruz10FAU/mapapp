@@ -1,3 +1,6 @@
+// Mapbox token used for address lookups and autocomplete
+const MAPBOX_TOKEN = 'sk.eyJ1IjoiY29kZXJzYW0xMDg4IiwiYSI6ImNtaWdrZ3J3NTA4NjEzZHBxbGltZDExeGYifQ.cqmyDtf34CEag_dIpC2MnA';
+
 class ChristmasLightsApp {
     constructor() {
         this.map = null;
@@ -158,11 +161,52 @@ class ChristmasLightsApp {
         }).addTo(this.map);
     }
 
+    // Suggest addresses as the user types, using the browser's built-in dropdown (<datalist>)
+    setupAddressAutocomplete(inputId) {
+        const input = document.getElementById(inputId);
+        if (!input) return;
+
+        const list = document.createElement('datalist');
+        list.id = `${inputId}-suggestions`;
+        document.body.appendChild(list);
+        input.setAttribute('list', list.id);
+        input.setAttribute('autocomplete', 'off');
+
+        let timer = null;
+        input.addEventListener('input', () => {
+            clearTimeout(timer);
+            const query = input.value.trim();
+            if (query.length < 3 || query === 'Current Location') {
+                list.innerHTML = '';
+                return;
+            }
+            // Wait until the user pauses typing, so we don't look up every keystroke
+            timer = setTimeout(async () => {
+                try {
+                    const response = await fetch(
+                        `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(query)}.json` +
+                        `?access_token=${MAPBOX_TOKEN}&autocomplete=true&country=us&types=address,poi,place` +
+                        `&proximity=-80.0534,26.7153&limit=5`   // favor results near Palm Beach
+                    );
+                    const data = await response.json();
+                    if (input.value.trim() !== query) return; // user kept typing
+                    list.innerHTML = '';
+                    (data.features || []).forEach(feature => {
+                        const option = document.createElement('option');
+                        option.value = feature.place_name;
+                        list.appendChild(option);
+                    });
+                } catch (error) {
+                    console.error('Autocomplete error:', error);
+                }
+            }, 300);
+        });
+    }
+
     async geocodeAddress(address) {
         try {
-            const accessToken = 'sk.eyJ1IjoiY29kZXJzYW0xMDg4IiwiYSI6ImNtaWdrZ3J3NTA4NjEzZHBxbGltZDExeGYifQ.cqmyDtf34CEag_dIpC2MnA'; // pk.xxxxx token with MAP:READ
             const response = await fetch(
-                `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(address)}.json?access_token=${accessToken}&limit=1`
+                `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(address)}.json?access_token=${MAPBOX_TOKEN}&limit=1`
             );
             const data = await response.json();
             
@@ -326,6 +370,7 @@ class ChristmasLightsApp {
     }
 
     setupEventListeners() {
+        this.setupAddressAutocomplete('trip-start-location');
         /*
         document.getElementById('search-input').addEventListener('input', (e) => {
             this.filterLocations(e.target.value);
@@ -1723,24 +1768,38 @@ class ChristmasLightsApp {
                     .trip-actions, .external-trip-links, button {
                         display: none !important;
                     }
+                    .print-now-link {
+                        display: block;
+                        margin: 0 auto 20px;
+                        padding: 14px;
+                        max-width: 300px;
+                        background: #155309;
+                        color: white;
+                        text-align: center;
+                        text-decoration: none;
+                        font-size: 18px;
+                        font-weight: bold;
+                        border-radius: 6px;
+                    }
                     @media print {
                         body { padding: 10px; }
                         .trip-leg { page-break-inside: avoid; }
                         .stop-item { page-break-inside: avoid; }
+                        .print-now-link { display: none; }
                     }
                 </style>
                 <script>
+                    // Open the print dialog automatically (phones included);
+                    // the "Print this trip" link is a backup if the browser doesn't
                     window.onload = function() {
-                        // Check if on desktop (width > 768px)
-                        if (window.innerWidth > 768) {
-                            setTimeout(function() {
-                                window.print();
-                            }, 500);
-                        }
+                        setTimeout(function() {
+                            window.print();
+                        }, 500);
                     };
                 </script>
             </head>
             <body>
+                <a href="#" class="print-now-link" onclick="window.print(); return false;">🖨️ Print this trip</a>
                 <h1>Christmas Lights Tour</h1>
                 <p class="print-date">Generated: ${new Date().toLocaleString()}</p>
                 <p style="text-align: center;"><strong>Starting Location:</strong> ${startLocation}</p>
@@ -1766,13 +1825,17 @@ class ChristmasLightsApp {
             </html>
         `;
         
-        // Create blob and open in new window
-        const blob = new Blob([htmlContent], { type: 'text/html' });
-        const url = URL.createObjectURL(blob);
-        window.open(url, '_blank');
-        
-        // Clean up the blob URL after a delay
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        // Open an empty tab and write the page straight into it.
+        // (The old version opened a temporary blob URL and deleted it after 1 second;
+        // iPhone Safari loads new tabs too slowly for that, so it showed a blank page.)
+        const printWindow = window.open('', '_blank');
+        if (!printWindow) {
+            alert('Please allow pop-ups for this site to print your trip.');
+            return;
+        }
+        printWindow.document.open();
+        printWindow.document.write(htmlContent);
+        printWindow.document.close();
     }
         // Export for Google Maps (opens directly in Google Maps with all waypoints)
     // Export for Google Maps (opens directly in Google Maps with all waypoints)

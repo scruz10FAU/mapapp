@@ -13,7 +13,7 @@
         "description": "Great mix of colors, unique animated lawn decorations and music!",
         "image_url": "./static/images/1240180thlane.jpeg",
         "website_url": "",
-        "confirmed_2026": false,
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -68,7 +68,7 @@
         "description": "Come by and check us out!</br>910 South Patrick Circle</br>West Palm Beach</br>33406</br>",
         "image_url": "./static/images/kazenFamily.jpg",
         "website_url": "https://www.facebook.com/christmaslightdisplay/",
-        "confirmed_2026": false,
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -126,7 +126,7 @@
         "description": "We welcome you to come see the lights on Segovia Ave. in LaMancha they run on FM channel 88.7 show runs from 6-9 every day until new years.",
         "image_url": "./static/images/segovia.jpg",
         "website_url": "https://www.facebook.com/share/AM5VQqWBMpLj4ok4/?mibextid=wwXIfr",
-        "confirmed_2026": false,
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -152,15 +152,6 @@
         "title": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
         "description": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
         "image_url": "./static/images/street_94.jpg",
-        "website_url": "",
-        "confirmed_2026": false,
-        "confirmed_2025": true,
-        "confirmed_2024": false
-    },
-    "129th Terrace N & 159th Ct N, Jupiter Farms, FL 33478": {
-        "title": "159th & 129th, Jupiter Farms",
-        "description": "Show is live! Come enjoy it from sundown to 10pm. Please respect the neighbors to the north and stay on my side of the street. </br>Radio Station is 93.1",
-        "image_url": "./static/images/jupiter_farms.jpg",
         "website_url": "",
         "confirmed_2026": false,
         "confirmed_2025": true,
@@ -298,6 +289,15 @@
         "description": "FREE! Thursday, December 3 - Wednesday, December 30: 6 - 10 p.m.</br>with special New Year's Eve hours Thursday, December 31: 8:00 p.m. - Midnight</br>The Great Lawn</br>100 N. Clematis Street</br></br>Starting on the night of the Holiday Tree Lighting, Sandi and the surrounding area will feature dynamic and synchronized nightly music and light shows through Wednesday, Dec. 31, from 6 – 10 p.m. (shows will be extended on New Year’s Eve through midnight). Rides on Ferris will be available during the same time for $5 per person per ride; rules and restrictions apply.</br></br>NOTE:  Shows start on the quarter hour except during special event nights: December 3, 10, 17 & 31. Sandi’s Music & Light Shows will follow a modified schedule on these evenings. Shows may take place between performances or after live entertainment concludes, with extended periods without shows. Please do not rely on the regular show schedule for these dates. Special event showtimes are being finalized and are subject to change.",
         "image_url": "./static/images/sandi.jpg",
         "website_url": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Music-Light-Shows",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
+    },
+    "5108 Palm Ridge Blvd, Delray Beach, FL 33484": {
+        "title": "Dunk the Grinch Light Show",
+        "description": "The display is open daily from 6 to 10 p.m. through Jan. 5, unless heavy rain forces it to close.</br>Santa Claus will be there Fridays, Saturdays and Sundays from 7 to 10 p.m.</br>Starting Saturday, the Grinch will be in a dunk tank every day from 7 to 10 p.m.",
+        "image_url": "./static/images/delray_show.png",
+        "website_url": "https://www.wptv.com/news/region-s-palm-beach-county/delray-beach/delray-beach-man-transforms-front-yard-into-free-winter-wonderland",
         "confirmed_2026": true,
         "confirmed_2025": false,
         "confirmed_2024": false
