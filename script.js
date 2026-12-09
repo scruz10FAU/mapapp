@@ -345,7 +345,7 @@ class ChristmasLightsApp {
             if (coords) {
                 valid++;
                 const marker = L.marker([coords.lat, coords.lng], {
-                    icon: this.isCancelled(location) ? cancelledIcon : defaultIcon
+                    icon: this.isUnavailable(location) ? cancelledIcon : defaultIcon
                 }).addTo(this.map);
                 
                 const popupContent = this.createPopupContent(address, location);
@@ -377,7 +377,7 @@ class ChristmasLightsApp {
 
     updateMarkerColors() {
         this.markers.forEach(({ marker, address, location, defaultIcon, selectedIcon, cancelledIcon }) => {
-            if (this.isCancelled(location)) {
+            if (this.isUnavailable(location)) {
                 marker.setIcon(cancelledIcon);
             } else if (this.selectedLocations.has(address)) {
                 marker.setIcon(selectedIcon);
@@ -392,11 +392,48 @@ class ChristmasLightsApp {
         return !!(location && location.cancelled_2026);
     }
 
-    // Badge shown next to a place's title: "Cancelled 2026" wins over "Confirmed 2026"
+    // Turn "YYYY-MM-DD" into a local date (new Date("YYYY-MM-DD") would shift it a day in Florida)
+    parseShowDate(value) {
+        if (!value) return null;
+        const [y, m, d] = String(value).split('-').map(Number);
+        if (!y || !m || !d) return null;
+        return new Date(y, m - 1, d);
+    }
+
+    // A show is closed for the season once the day AFTER its "end_date" begins
+    // (the end date itself still counts as open)
+    hasEnded(location) {
+        const end = this.parseShowDate(location && location.end_date);
+        if (!end) return false;
+        const dayAfterEnd = new Date(end.getFullYear(), end.getMonth(), end.getDate() + 1);
+        return new Date() >= dayAfterEnd;
+    }
+
+    // Cancelled or closed-for-the-season shows still appear, but can't be added to a trip
+    isUnavailable(location) {
+        return this.isCancelled(location) || this.hasEnded(location);
+    }
+
+    // "📅 Dec 4, 2026 – Jan 3, 2027" (or just the start / end if only one is set)
+    showDatesHtml(location) {
+        const fmt = (date) => date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        const start = this.parseShowDate(location.start_date);
+        const end = this.parseShowDate(location.end_date);
+        let text = '';
+        if (start && end) text = `${fmt(start)} – ${fmt(end)}`;
+        else if (start) text = `Starts ${fmt(start)}`;
+        else if (end) text = `Through ${fmt(end)}`;
+        return text ? `<div class="show-dates">📅 ${text}</div>` : '';
+    }
+
+    // Badge shown next to a place's title: Cancelled > Closed for the season > Confirmed
     statusBadge(location, extraStyle = '') {
         const style = extraStyle ? ` style="${extraStyle}"` : '';
         if (this.isCancelled(location)) {
             return `<span class="cancelled-badge"${style}>Cancelled 2026</span>`;
+        }
+        if (this.hasEnded(location)) {
+            return `<span class="closed-badge"${style}>Closed for the season</span>`;
         }
         if (location.confirmed_2026) {
             return `<span class="confirmed-badge"${style}>Confirmed 2026</span>`;
@@ -404,10 +441,13 @@ class ChristmasLightsApp {
         return '';
     }
 
-    // "Add to trip" checkbox for the popup / details window, or a notice if cancelled
+    // "Add to trip" checkbox for the popup / details window, or a notice if it can't be added
     tripCheckboxHtml(address, location) {
         if (this.isCancelled(location)) {
             return `<div class="cancelled-notice">This show is cancelled for 2026 and can't be added to a trip.</div>`;
+        }
+        if (this.hasEnded(location)) {
+            return `<div class="closed-notice">This show is closed for the season and can't be added to a trip.</div>`;
         }
         const isSelected = this.selectedLocations.has(address);
         return `
@@ -442,6 +482,7 @@ class ChristmasLightsApp {
                 <div class="popup-title">${location.title} ${confirmedBadge}</div>
                 ${checkboxHtml}
                 ${this.isCancelled(location) ? '' : `<div><strong>${address}</strong></div>`}
+                ${this.showDatesHtml(location)}
                 ${imageHtml}
                 <div class="popup-description">${location.description.replace(/(<\/br>|<br>)/gi, '<br>')}</div>
                 ${websiteHtml}
@@ -803,7 +844,8 @@ class ChristmasLightsApp {
         for (const [address, location] of Object.entries(this.filteredLocations)) {
             const item = document.createElement('div');
             const cancelled = this.isCancelled(location);
-            item.className = `location-item ${this.selectedLocations.has(address) ? 'selected' : ''} ${cancelled ? 'cancelled' : ''}`;
+            const unavailable = this.isUnavailable(location); // cancelled or closed for the season
+            item.className = `location-item ${this.selectedLocations.has(address) ? 'selected' : ''} ${unavailable ? 'cancelled' : ''}`;
 
             const confirmedBadge = this.statusBadge(location);
 
@@ -813,11 +855,12 @@ class ChristmasLightsApp {
 
             item.innerHTML = `
                 <div class="location-header">
-                    <input type="checkbox" style="width: 30px; height: 30px;" class="location-checkbox" ${this.selectedLocations.has(address) ? 'checked' : ''} ${cancelled ? 'disabled title="Cancelled for 2026"' : ''}>
+                    <input type="checkbox" style="width: 30px; height: 30px;" class="location-checkbox" ${this.selectedLocations.has(address) ? 'checked' : ''} ${unavailable ? `disabled title="${cancelled ? 'Cancelled for 2026' : 'Closed for the season'}"` : ''}>
                     <div class="location-title">${location.title}</div>
                     ${confirmedBadge}
                 </div>
                 ${cancelled ? '' : `<div class="location-address">${address}</div>`}
+                ${this.showDatesHtml(location)}
                 <div class="location-description">${truncatedDescription}${location.description.length > 150 ? '...' : ''}</div>
             `;
 
@@ -844,7 +887,7 @@ class ChristmasLightsApp {
     }
 
     toggleSelection(address) {
-        if (this.isCancelled(this.locations[address])) {
+        if (this.isUnavailable(this.locations[address])) {
             this.selectedLocations.delete(address);
         } else if (this.selectedLocations.has(address)) {
             this.selectedLocations.delete(address);
@@ -858,7 +901,7 @@ class ChristmasLightsApp {
 
     selectAll() {
         for (const [address, location] of Object.entries(this.filteredLocations)) {
-            if (!this.isCancelled(location)) {
+            if (!this.isUnavailable(location)) {
                 this.selectedLocations.add(address);
             }
         }
@@ -1002,6 +1045,7 @@ class ChristmasLightsApp {
             <h2>${location.title} ${confirmedBadge}</h2>
             ${checkboxHtml}
             ${this.isCancelled(location) ? '' : `<p><strong>Address:</strong> ${address}</p>`}
+            ${this.showDatesHtml(location)}
             ${imageHtml}
             <div style="line-height: 1.6;">
                 ${location.description.replace(/(<\/br>|<br>)/gi, '<br>')}

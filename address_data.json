@@ -149,11 +149,11 @@
         "confirmed_2024": false
     },
     "18592 94th Street North, Loxahatchee, Florida, 33470": {
-        "title": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
-        "description": "A Christmas Winter Wonderland!🎅🎁🛷🤶☃️🎄⛄️❄️🧑‍🎄",
+        "title": "Rebecca's Cottage",
+        "description": "Winter Wonderland 🎄❄️🎅🦌🎀🤶🎁🧑‍🎄⛄️☃️",
         "image_url": "./static/images/street_94.jpg",
         "website_url": "",
-        "confirmed_2026": false,
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -271,7 +271,7 @@
         "description": "Christmas lights synced to music",
         "image_url": "",
         "website_url": "",
-        "confirmed_2026": false,
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
     },
@@ -289,6 +289,8 @@
         "description": "FREE! Thursday, December 3 - Wednesday, December 30: 6 - 10 p.m.</br>with special New Year's Eve hours Thursday, December 31: 8:00 p.m. - Midnight</br>The Great Lawn</br>100 N. Clematis Street</br></br>Starting on the night of the Holiday Tree Lighting, Sandi and the surrounding area will feature dynamic and synchronized nightly music and light shows through Wednesday, Dec. 31, from 6 – 10 p.m. (shows will be extended on New Year’s Eve through midnight). Rides on Ferris will be available during the same time for $5 per person per ride; rules and restrictions apply.</br></br>NOTE:  Shows start on the quarter hour except during special event nights: December 3, 10, 17 & 31. Sandi’s Music & Light Shows will follow a modified schedule on these evenings. Shows may take place between performances or after live entertainment concludes, with extended periods without shows. Please do not rely on the regular show schedule for these dates. Special event showtimes are being finalized and are subject to change.",
         "image_url": "./static/images/sandi.jpg",
         "website_url": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Music-Light-Shows",
+        "start-date": "12-03-2026",
+        "end-date": "12-31-2026",
         "confirmed_2026": true,
         "confirmed_2025": false,
         "confirmed_2024": false
@@ -298,6 +300,34 @@
         "description": "The display is open daily from 6 to 10 p.m. through Jan. 5, unless heavy rain forces it to close.</br>Santa Claus will be there Fridays, Saturdays and Sundays from 7 to 10 p.m.</br>Starting Saturday, the Grinch will be in a dunk tank every day from 7 to 10 p.m.",
         "image_url": "./static/images/delray_show.png",
         "website_url": "https://www.wptv.com/news/region-s-palm-beach-county/delray-beach/delray-beach-man-transforms-front-yard-into-free-winter-wonderland",
+        "end_date": "2027-01-05",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
+    },
+    "Mandarin Blvd & 60th St N, The Acreage, FL 33470": {
+        "title": "Mandarin Blvd & 60th St N",
+        "description": "The image doesn't do this one justice",
+        "image_url": "./static/images/mand_60th.jpeg",
+        "website_url": "",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
+    },
+    "4042 Coontie Ct, Lake Worth, FL 33462": {
+        "title": "Joy",
+        "description": "About 40k lights on 2 house plus a few other house I did in the development.",
+        "image_url": "",
+        "website_url": "",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
+    },
+    "16190 67th Court North, Loxahatchee, FL 33470": {
+        "title": "Corner house on 67th Court North and Seminole Pratt",
+        "description": "Still not finished putting up lights but they are many!! Adding more each day!",
+        "image_url": "",
+        "website_url": "",
         "confirmed_2026": true,
         "confirmed_2025": false,
         "confirmed_2024": false

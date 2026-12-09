@@ -204,6 +204,38 @@ body {
     font-weight: bold;
 }
 
+/* Closed for the season (end_date has passed) */
+.closed-badge {
+    background: #6c757d;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 10px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.closed-notice {
+    background: #f1f3f5;
+    color: #495057;
+    padding: 8px 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* "📅 Dec 4, 2026 – Jan 3, 2027" line on cards, popups and the details window */
+.show-dates {
+    font-size: 13px;
+    color: #155309;
+    font-weight: 600;
+    margin: 4px 0 6px;
+}
+
+.location-item.cancelled .show-dates {
+    color: #999;
+}
+
 .location-address {
     color: #666;
     font-size: 14px;
