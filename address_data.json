@@ -4,6 +4,8 @@
         "description": "We will begin our show on December 4, 2026, and continue every weekend until January 3, 2027.</br>Show Days:</br> • Friday at 7:00pm</br> • Saturday at 7:00pm and 8:30pm</br> • Sunday at 7:00pm</br> • Christmas Eve at 7:00pm</br> • Christmas Day at 7:00pm</br> • New Year's Eve at 7:00pm</br> • New Year's Day at 7:00pm</br>We hope you enjoy this show made with lots of love for our friends, neighbors and everyone ❤️</br>Happy Holidays to everyone and thank you!",
         "image_url": "./static/images/megaXmas26.jpg",
         "website_url": "https://www.facebook.com/events/1912895202597952/",
+        "start-date": "2027-01-03",
+        "end-date": "2026-12-04",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
@@ -77,6 +79,7 @@
         "description": "Every night starting the 10th between 8 and 9 on Seminole Pratt and Northlake",
         "image_url": "./static/images/grinch.jpg",
         "website_url": "https://www.facebook.com/Grinchofnorthlake",
+        "start-date": "2026-12-10",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true,
@@ -126,6 +129,7 @@
         "description": "We welcome you to come see the lights on Segovia Ave. in LaMancha they run on FM channel 88.7 show runs from 6-9 every day until new years.",
         "image_url": "./static/images/segovia.jpg",
         "website_url": "https://www.facebook.com/share/AM5VQqWBMpLj4ok4/?mibextid=wwXIfr",
+        "end-date": "2027-01-01",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
@@ -135,6 +139,7 @@
         "description": "Santas Mailbox Has Been Dropped Off</br> - Now until Dec 16 mailbox will be out</br> - 13421 79th Ct N WPB , FL 33412</br>(off temple & Avacado 3rd house left)</br> - Please be sure letters and return address are legible</br> - Santa does return Personalized letters</br> - Stamp Donations or any donation greatly appreciated</br> - PLEASE contact me of you are planning on sending a letter from classrooms.</br></br>🎄🎄🎄🎄 Merry Christmas 🎄🎄🎄🎄",
         "image_url": "./static/images/santa_mail.jpg",
         "website_url": "https://www.facebook.com/photo/?fbid=10165362181749736&set=gm.10164012477828722&idorvanity=35606753721",
+        "end-date": "2026-12-16",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
@@ -171,6 +176,8 @@
         "description": "Starts 🗓️ November 26th 2026 - January 1st 2027</br>⏰ 6pm - 10pm (weather permitting)</br>🎟️ Free To Visit / Free Parking</br>The Macek Family Holiday Display is 1 of the most, if not THE most popular Holiday Displays in South Florida and for good reason! They have over 170,000 lights and everything looks beautiful. We love the Santa's Workshop and they handmade most of their displays. This place brings a really large crowd the closer it gets to Christmas so if you want a more chill experience, go there soon </br>(credit https://www.facebook.com/CodieNDrew)",
         "image_url": "./static/images/macek.jpg",
         "website_url": "https://www.yelp.com/biz/the-macek-family-christmas-lights-pompano-beach",
+        "start-date": "2026-11-26",
+        "end-date": "2027-01-01",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
@@ -235,6 +242,7 @@
         "description": "5th Ave Christmas Lights</br>📍 4007 NW Fifth Ave, Boca Raton, FL 33431</br>🗓️ Now - December 31st 2024</br>⏰ 6pm - 9pm (weather permitting)</br>We love the Christmas spirit this neighborhood brings to the community! Multiple houses go all out with their decorations. Wear the red pajamas, sip on hot cocoa and take some holiday pictures!</br>Pick up our 2025 Holiday Guide today and explore the beautiful house displays with your family.",
         "image_url": "./static/images/5thave.jpg",
         "website_url": "https://www.yelp.com/biz/5th-ave-christmas-lights-boca-raton",
+        "end-date": "2026-12-31",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
@@ -244,6 +252,8 @@
         "description": "Nov 27th 2026 - December 31st, 2026</br>⏰ Mon - Sun: 6 PM - 10 PM</br>🎟️ Free</br>This is the best holiday home in Fort Lauderdale! Featured on ABC’s The Great Christmas Light Fight, this display is nothing short of magical. With over 300,000 lights, animated Santa statues, artificial snow, and a stunning walkway under glowing lights, this is a holiday wonderland you don’t want to miss. ✨</br>There’s a spacious area for parking, but it gets busy as Christmas approaches, so plan ahead and arrive early for the best experience. 🚗</br>Don’t miss this amazing holiday experience and follow @thebrowardscene for more amazing holiday homes in South Florida! 🎄</br>(credit: https://www.instagram.com/thebrowardscene/)",
         "image_url": "./static/images/messingschlager.png",
         "website_url": "",
+        "start-date": "2026-11-27",
+        "end-date": "2026-12-31",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": false
@@ -289,8 +299,8 @@
         "description": "FREE! Thursday, December 3 - Wednesday, December 30: 6 - 10 p.m.</br>with special New Year's Eve hours Thursday, December 31: 8:00 p.m. - Midnight</br>The Great Lawn</br>100 N. Clematis Street</br></br>Starting on the night of the Holiday Tree Lighting, Sandi and the surrounding area will feature dynamic and synchronized nightly music and light shows through Wednesday, Dec. 31, from 6 – 10 p.m. (shows will be extended on New Year’s Eve through midnight). Rides on Ferris will be available during the same time for $5 per person per ride; rules and restrictions apply.</br></br>NOTE:  Shows start on the quarter hour except during special event nights: December 3, 10, 17 & 31. Sandi’s Music & Light Shows will follow a modified schedule on these evenings. Shows may take place between performances or after live entertainment concludes, with extended periods without shows. Please do not rely on the regular show schedule for these dates. Special event showtimes are being finalized and are subject to change.",
         "image_url": "./static/images/sandi.jpg",
         "website_url": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Sandis-Music-Light-Shows",
-        "start-date": "12-03-2026",
-        "end-date": "12-31-2026",
+        "start-date": "2026-12-03",
+        "end-date": "2026-12-31",
         "confirmed_2026": true,
         "confirmed_2025": false,
         "confirmed_2024": false
