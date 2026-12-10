@@ -337,11 +337,21 @@
     },
     "16190 67th Court North, Loxahatchee, FL 33470": {
         "title": "Corner house on 67th Court North and Seminole Pratt",
-        "description": "Still not finished putting up lights but they are many!! Adding more each day!",
+        "description": "We have a lot of different lights. two different Nativity scenes in different locations. Dragon by the water. group of people skating. Group or reindeer. Santa fishing. Santa with overhead lights. Santa and reindeer. Grinch. Penguins and igloos. Bears. Packages. Angel in tree. Parrot in tree Grinch things. Wreaths. Merry Christmas light up. Soon to be Santa and reindeer on roof waiting for help to get them up there. Full size Light up city with several Christmas trees. Elves throwing ball. Several wire light up animals.",
         "image_url": "",
         "website_url": "",
         "confirmed_2026": true,
         "confirmed_2025": false,
         "confirmed_2024": false
+    },
+    "118 Ponce de Leon Street, Royal Palm Beach, FL 33470": {
+        "title": "Corner house on 67th Court North and Seminole Pratt",
+        "description": "The Sleek Family has done a Christmas Light Show for over 15 years! This light show grows every year!",
+        "image_url": "./static/images/sleek.jpg",
+        "website_url": "https://www.facebook.com/familysleeklights21",
+        "end_date": "2027-01-01",
+        "confirmed_2026": true,
+        "confirmed_2025": true,
+        "confirmed_2024": true
     }
 }
