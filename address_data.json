@@ -40,10 +40,11 @@
     },
     "405 Las Palmas St, Royal Palm Beach, FL 33411": {
         "title": "Whoville",
-        "description": "THE GRINCH IS BACK IN TOWN </br>Come visit the GRINCH in Whooville and take your </br>holiday pics. Tunnel of lights, scavenger hunt and interact with the Grinch.</br>405 Las Palmas Street in La Mancha </br>Tonight Friday 7:30 - 9</br>Saturday 12/7  6:30 -930</br>Sunday 12/8 6:30 -9</br>",
+        "description": "THE GRINCH WELCOMES YOU ALL TO OPENING NIGHT IN WHOOVILLE!</br>TONIGHT 12/11 6 - 9PM</br>(NO SCAVENGER HUNT TONIGHT - STARTS TOMORROW)</br>SATURDAY 12/12 6 - 10PM</br>SUNDAY 12/13  6 - 9PM</br>***PLEASE DON'T FORGET WE ARE HOSTING A TOY DRIVE THIS YEAR FOR 'BACK TO BASICS'  - a local 501-3c serving Palm Beach County",
         "image_url": "./static/images/whoville.jpg",
         "website_url": "https://www.facebook.com/profile.php?id=61583863263559",
-        "confirmed_2026": false,
+        "start_date": "2026-12-11",
+        "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
     },
@@ -76,8 +77,8 @@
     },
     "Northlake Blvd & Seminole Pratt Whitney Rd, Loxahatchee, FL, 33470": {
         "title": "The Grinch of Northlake",
-        "description": "Every night starting the 10th between 8 and 9 on Seminole Pratt and Northlake",
-        "image_url": "./static/images/grinch.jpg",
+        "description": "THE DAY YOU STINKY PEOPLE HAVE BEEN WAITING FOR IS FINALLY HERE. GRINCHMAS STARTS TONIGHT! 🎄💚</br></br>📍 SEMINOLE PRATT & NORTHLAKE</br>Same corner as the last two years. I'll be there around 8–9 PM most nights through Christmas Eve, weather permitting. Sometimes I show up late. Sometimes I leave early. Roll up at 8:59 and you might get me or you might get a corner.</br>Stay in your vehicle and drive slow. I can yell through a window just fine.</br></br>🏥 HOSPITAL NIGHTS</br>A few nights I'll be visiting kids at local children's hospitals. I'll post those dates as soon as I know them. 💚</br></br>🎁 GRINCHMAS TOY DRIVE</br>I've teamed up with The Kemp Legacy Foundation to collect toys for local kids this Christmas. You can give toys directly to me or drop them off at the Green Market leading up to the meet & greet.</br></br>📸 FIRST OFFICIAL MEET & GREET • SUNDAY, DECEMBER 20</br>📍 Green Market at Downers Park</br>16700 East Downers Drive, Loxahatchee, FL 33470</br>Bring a toy to donate, get a picture, and grab an onion start for the kids. Plant it at home and in about 100 days they can harvest their very own onion!",
+        "image_url": "./static/images/grinchNL.jpg",
         "website_url": "https://www.facebook.com/Grinchofnorthlake",
         "start_date": "2026-12-10",
         "confirmed_2026": true,
@@ -346,12 +347,22 @@
     },
     "118 Ponce de Leon Street, Royal Palm Beach, FL 33470": {
         "title": "Sleek Christmas Lights House",
-        "description": "The Sleek Family has done a Christmas Light Show for over 15 years! This light show grows every year!",
+        "description": "Christmas lights are finally on!!! Bad weather and so many wiring issues can't stop us from getting something together for you all to enjoy!</br></br>⏰ Sunday - Thursday 5 - 9pm</br>⏰ Friday & Saturday 5 - 10pm</br>🗓️ Now until New Year's night! (weather permitting)</br></br>📍 La Mancha</br>118 Ponce de Leon</br></br>The Sleek Family has done a Christmas Light Show for over 15 years! This light show grows every year!",
         "image_url": "./static/images/sleek.jpg",
         "website_url": "https://www.facebook.com/familysleeklights21",
         "end_date": "2027-01-01",
         "confirmed_2026": true,
         "confirmed_2025": true,
         "confirmed_2024": true
+    },
+    "13081 61st Ln N, West Palm Beach, FL 33412": {
+        "title": "13081 61st Ln N",
+        "description": "",
+        "image_url": "./static/images/13081_WPB.png",
+        "website_url": "https://www.facebook.com/reel/1872363750616087",
+        "end_date": "",
+        "confirmed_2026": true,
+        "confirmed_2025": false,
+        "confirmed_2024": false
     }
 }
